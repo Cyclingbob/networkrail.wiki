@@ -1,8 +1,8 @@
 ## Client
 Represents client that connects to the datafeeds
 ### Parameters (e,p)
-- `String` email
-- `String` password
+- `String` email (Your Network Rail Data Feeds email)
+- `String` password (Your Network Rail Data Feeds password)
 
 ### Properties
 - `String` email
