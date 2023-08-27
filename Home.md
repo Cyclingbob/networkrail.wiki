@@ -1,5 +1,5 @@
 # Network Rail
-A collection of code for accessing the Network Rail  [data feeds](https://datafeeds.networkrail.co.uk "data feeds"). This service has limited capacity so if you create an account you will be placed onto the waiting list until capacity becomes available. There is a lot of platform jargon for this repository so reference the [glossary](#glossaryacronyms) if you don't understand a term
+A collection of code for accessing the Network Rail  [data feeds](https://datafeeds.networkrail.co.uk "data feeds"). This service has limited capacity so if you create an account you will be placed onto the waiting list until capacity becomes available. There is a lot of platform jargon for this repository so reference the [glossary](https://github.com/Cyclingbob/networkrail/wiki/Glossary) if you don't understand a term
 
 ## Subscribing to the datafeeds
 You can create an account [here](https://datafeeds.networkrail.co.uk "here").
@@ -61,10 +61,6 @@ client.Schedule.downloadToFile(type, day, path.join(__dirname, './schedule.json'
 	console.log('Downloaded')
 }).catch(console.error)
 ```
-
-## Documentation
-
-The full documentation is available [here](https://github.com/Cyclingbob/networkrail/blob/main/documentation.md "here").
 
 ## Glossary/Acronyms
 - `TD`: Train Describer. This feed "provides low-level detail about the position of trains and their train reporting number through a network of berths" as described [here](https://wiki.openraildata.com//index.php?title=TD "here"). In short this feed allows you to track trains and their locations on a railway line.
