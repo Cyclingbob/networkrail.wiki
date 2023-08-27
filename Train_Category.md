@@ -3,7 +3,7 @@ Describes the type of service, for example Ordinary Passenger or International o
 
 Methods
 - `function` parse(data)\
-	Parameter: `String` data (data is copied highlighted text from train category on the OpenRailData wiki (trainCategory.txt in repository))\
+	&nbsp&nbspParameter: `String` data (data is copied highlighted text from train category on the OpenRailData wiki (trainCategory.txt in repository))\
 	Returns `Object` of train categories\
 		`String` code (2 digit code train category)\
 		`String` description (describes that category item)\
