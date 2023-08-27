@@ -62,7 +62,7 @@ client.Schedule.downloadToFile(type, day, path.join(__dirname, './schedule.json'
 }).catch(console.error)
 ```
 
-#Reference
+## Reference
 Reference can be found [here](https://github.com/Cyclingbob/networkrail/wiki/Reference)
 
 ## Glossary/Acronyms
