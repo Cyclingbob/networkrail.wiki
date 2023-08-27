@@ -1,0 +1,11 @@
+- `TD`: Train Describer. This feed "provides low-level detail about the position of trains and their train reporting number through a network of berths" as described [here](https://wiki.openraildata.com//index.php?title=TD "here"). In short this feed allows you to track trains and their locations on a railway line.
+
+- `Berth`: A space on the railway which can only have 1 train in it at a time. A railway line is made up of multiple berths which allow multiple trains to use the line at the same time. Berths are used to prevent trains colliding with each other as a train behind cannot enter an occupied berth. A train describer berth usually represents a signal. You can find out more [here](https://wiki.openraildata.com/index.php?title=TD_Berths "here").
+
+- `SCHEDULE`: A datafeed which contains train schedules from Network Rail. The code on this repositry accesses the JSON feed. You can use the `SCHEDULE` feed to get information about a train service including its route and timing and other data. [This webpage](https://wiki.openraildata.com/index.php?title=Schedule_Records "This webpage") can help you understand the data.
+
+- `SMART`: This is a database containing details of all the `TD` berths and allows movements to be translated into arrivals and departures from locations. When you recieve a train movement message from the TD data feed you can use SMART to work out the location of a train relative to stations and platforms and specific geographical locations by their `STANOX` code. More information about SMART [here](https://wiki.openraildata.com//index.php?title=Reference_Data#SMART:_Berth_Stepping_Data "here").
+
+- `STANOX`: These codes can refer to non station locations such as siding and junctions and they are grouped by geographical area. A single location may have multiple codes representing it. [More here](https://wiki.openraildata.com/index.php?title=STANOX_Areas "More here")
+
+- `CORPUS`: This is a database which you can use to to match location reference codes to location descriptions and other location reference codes. CORPUS can be used to search by `STANOX`, `TIPLOC`, `CRRS/3-Alpha` and [more types](https://wiki.openraildata.com/index.php?title=Reference_Data#CORPUS:_Location_Reference_Data "more types").
